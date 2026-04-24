@@ -1,0 +1,57 @@
+{
+  "name": "expo-telegram-login",
+  "version": "1.0.0",
+  "description": "Native Telegram Login (OIDC + PKCE) module for Expo — opens the Telegram app directly via the crossapp flow with an ASWebAuthenticationSession / Chrome Custom Tabs fallback",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./app.plugin": "./app.plugin.js"
+  },
+  "files": [
+    "src",
+    "ios",
+    "android",
+    "app.plugin.js",
+    "expo-module.config.json"
+  ],
+  "scripts": {
+    "lint": "eslint src --ext .ts,.tsx"
+  },
+  "keywords": [
+    "expo",
+    "react-native",
+    "telegram",
+    "login",
+    "oauth2",
+    "oidc",
+    "pkce",
+    "crossapp",
+    "ios",
+    "android"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/expo-telegram-login"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "peerDependencies": {
+    "expo": ">=50.0.0",
+    "expo-modules-core": ">=1.0.0",
+    "react-native": ">=0.73.0"
+  },
+  "peerDependenciesMeta": {
+    "expo": {
+      "optional": false
+    },
+    "expo-modules-core": {
+      "optional": false
+    },
+    "react-native": {
+      "optional": false
+    }
+  }
+}

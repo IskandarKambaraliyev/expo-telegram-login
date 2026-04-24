@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["TelegramLoginModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.telegramlogin.TelegramLoginModule"]
+  }
+}
